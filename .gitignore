@@ -1,0 +1,28 @@
+# Prevent accidental publication of unpublished data and outputs.
+# Revisit these rules only when the full release is approved.
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.zip
+*.7z
+*.mat
+*.h5
+*.hdf5
+/PLS_Output/
+/Statisic/
+/Naive_Baseline_Output/
+/Age_Model_Comparison_Output/
+/Age_Group_Prediction_Output/
+/Age_Error_Figures/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
